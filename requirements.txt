@@ -1,0 +1,7 @@
+msal
+requests
+flask
+pandas
+numpy
+sqlalchemy
+oracledb
